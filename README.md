@@ -1,18 +1,14 @@
-## Hi there 👋
+## Bohdan Cherkai
 
-I'm currently studying Accounting & Computer Science at W&L University
+Accounting & Computer Science at Washington and Lee University, class of 2028.
 
-<!--
-**cherkaibohdan/cherkaibohdan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Interested in the brain and everything else.
 
-Here are some ideas to get you started:
+**Projects**
+- **Terra** — interactive map combining 262,221 public cave and mine records, LiDAR terrain, and karst geology, with a lead finder ranking likely cave entrances and private pins for cavers. Co-built with Ian for BUS 3221. [cave-mapping](https://github.com/cherkaibohdan/cave-mapping)
+- **Causal Language Research** — tested whether causal language in S&P 500 earnings releases buffers stock reactions to earnings surprises. Python pipeline over 11,605 8-K releases, fine-tuned ModernBERT on 3,100+ labeled sentences, fixed-effects regression, no significant buffering effect (p = 0.63).
+- **InsuranceSaid** — AI tool for health insurance denial appeals. In development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Skills:** Python, Pandas, Java, TypeScript, Excel, SEC EDGAR API, ModernBERT / NLP
+
+**Contact:** bcherkai@mail.wlu.edu
