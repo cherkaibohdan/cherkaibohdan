@@ -1,6 +1,6 @@
 # Bohdan Cherkai
 
-I'm an Accounting and Computer Science student at Washington and Lee University, Class of 2028. I'm especially interested in the brain 
+I'm an Accounting and Computer Science student at Washington and Lee University, Class of 2028
 
 ## Projects
 
