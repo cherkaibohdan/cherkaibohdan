@@ -2,7 +2,7 @@
 
 Accounting & Computer Science at Washington and Lee University, class of 2028.
 
-Interested in the brain and everything else.
+Interested in the brain and other stuff.
 
 **Projects**
 - **Terra** — interactive map combining 262,221 public cave and mine records, LiDAR terrain, and karst geology, with a lead finder ranking likely cave entrances and private pins for cavers. Co-built with Ian for BUS 3221. [cave-mapping](https://github.com/cherkaibohdan/cave-mapping)
