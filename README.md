@@ -7,6 +7,8 @@ I'm an Accounting and Computer Science student at Washington and Lee University,
 ### [Terra](https://github.com/cherkaibohdan/cave-mapping)
 An interactive map combining 262,221 public cave and mine records, LiDAR terrain, and karst geology. It includes a lead finder for likely cave entrances and private pins for cavers. Co-built with Ian Ehrlich.
 
+**[Open the map ↗](https://terra-underground-map.cherishedmanta16.chatgpt.site/)**
+
 ---
 
 ### Causal Language Research
@@ -16,6 +18,8 @@ A study of whether causal language in S&P 500 earnings releases buffers stock re
 
 ### [Picasso](https://github.com/cherkaibohdan/picasso)
 A Java interpreter that turns math expressions into images and interactive fractals. I built the language’s assignment feature and the dropdown for reusing formulas.
+
+**[Try it ↗](https://cherkaibohdan.github.io/picasso/)**
 
 ---
 
